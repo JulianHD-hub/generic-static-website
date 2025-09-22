@@ -5,14 +5,14 @@ html, body {
 }
 
 body {
-  height: 100vh;
+  min-height: 100vh;
   font-family: system-ui, sans-serif;
   margin: 0;
   background: linear-gradient(120deg, #f8fafc 70%, #e7eaf2 100%);
   color: #222;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  overflow-x: hidden; /* allow normal page scrolling */
 }
 
 header {
@@ -38,7 +38,7 @@ main {
   justify-content: center;
   min-height: 65vh;
   position: relative;
-  overflow-y: auto;
+  overflow: visible; /* use normal page scroll instead of inner scroll */
 }
 
 footer {
